@@ -20,7 +20,7 @@
 每项写下：通过 / 不通过，不通过就写看到了什么（截图更好）。
 
 1. **网页课件**：Chrome 打开课件，按 Ctrl+Cmd+F 全屏，方向键翻完 21 页；切到另一个标签再切回来，确认仍是全屏。Safari 也翻一遍。
-2. **动画版 PPT**：用 Keynote 和 PowerPoint for Mac（有哪个测哪个）打开 community-ai-course.pptx。看：会不会提示修复；放映时每页视频是否自动播放；点一下是否翻到下一页；有没有闪一下最终画面。
+2. **动画版 PPT**：WPS for Mac 已于 2026-11-30 验证：放映时每页自动播放。还没测的是 Keynote 和 PowerPoint for Mac。用它们打开 community-ai-course.pptx。看：会不会提示修复；放映时每页视频是否自动播放；点一下是否翻到下一页；有没有闪一下最终画面。
 3. **送审版 PPT**：打开 community-ai-course-review.pptx，21 页截图和备注都在。
 4. **演示提问**：用 Chrome 打开 chat.deepseek.com（讲课专用账号），按《演示素材.md》依次发 W、A1、A2、B1、B2、C1、C2、D1、E1、E2，每条新开对话（同一组的 A1/A2 等在同一对话里）。记下：每条从发送到写完用了多少秒；回答是否符合素材里的“把关点”；D1 的百分比是否和素材里的正确数字一致。把回答复制保存成文字。
 5. **DeepSeek Harness 桌面版**：从官网下载 Mac 版，用 DeepSeek 开放平台账号登录（要有余额）。新建文件夹，放入 社区统计表.xlsx，选为工作区，发《演示素材.md》里的 D2。记下：用了多久；是否生成“汇报图表.xlsx”和“汇报.pptx”；图上的数字对不对；能否在 Harness 里预览。
